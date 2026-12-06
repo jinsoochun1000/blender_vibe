@@ -1,5 +1,7 @@
 # 서울 한강 다리 28 — Blender 3D 인포그래픽 (개발자 가이드)
 
+![서울 한강 다리 28 렌더 화면](seoul_bridges28_opus55/screenshot.png)
+
 서울 구간 한강 다리 28개를 **3D 인포그래픽 장면**으로 만들고, 그 장면에 **20초짜리 애니메이션과 렌더 설정**을 입히는 Blender Python(bpy) 스크립트 모음입니다.
 
 - 장면 생성: [hangang_bridges.py](seoul_bridges28_opus55/hangang_bridges.py)
